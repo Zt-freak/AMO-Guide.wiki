@@ -1,3 +1,30 @@
+### Basis
+
+<details>
+<summary> HTML </summary>
+
+</details>
+
+<details>
+<summary> CSS </summary>
+
+</details>
+
+<details>
+<summary> JavaScript </summary>
+
+</details>
+
+<details>
+<summary> PHP </summary>
+
+</details>
+
+<details>
+<summary> C# </summary>
+
+</details>
+
 ### Back-end
 
 <details>
