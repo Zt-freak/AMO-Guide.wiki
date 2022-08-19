@@ -1,34 +1,58 @@
 ### Basis
 
 <details>
-<summary> HTML </summary>
+<summary>
+
+#### <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg" alt="drawing" width="20"> HTML
+
+</summary>
 
 </details>
 
 <details>
-<summary> CSS </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="drawing" width="20"> CSS
+
+</summary>
 
 </details>
 
 <details>
-<summary> JavaScript </summary>
+<summary>
+
+#### <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" alt="drawing" width="20"> JavaScript
+
+</summary>
 
 </details>
 
 <details>
-<summary> PHP </summary>
+<summary>
+
+#### <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="drawing" width="20"> PHP
+
+</summary>
 
 </details>
 
 <details>
-<summary> C# </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" alt="drawing" width="20"> C#
+
+</summary>
 
 </details>
 
 ### Back-end
 
 <details>
-<summary> Symfony </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Symfony
+
+</summary>
 
 1. [[Opzet Symfony-ontwikkeling|Symfony-Setup]]
 1. [[Project aanmaken|Symfony-project-creation]]
@@ -55,12 +79,20 @@
 </details>
 
 <details>
-<summary> Laravel </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Laravel
+
+</summary>
 
 </details>
 
 <details>
-<summary> ASP.NET </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> ASP.NET
+
+</summary>
 
 1. [[Opzet .NET|dotnet-setup]]
 1. [[Project aanmaken|dotnet-project-creation]]
@@ -90,29 +122,49 @@
 ### Front-end
 
 <details>
-<summary> React </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> React
+
+</summary>
 
 </details>
 
 <details>
-<summary> Angular </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Angular
+
+</summary>
 
 </details>
 
 <details>
-<summary> Vue </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Vue
+
+</summary>
 
 </details>
 
 <details>
-<summary> jQuery </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> jQuery
+
+</summary>
 
 </details>
 
 ### Source control
 
 <details>
-<summary> Git </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Git
+
+</summary>
 
 1. [[Opzet Git|Git-setup]]
 1. [[Opzet GitHub|Git-GitHub]]
@@ -129,33 +181,19 @@
 ### Styling
 
 <details>
-<summary> Sass/SCSS </summary>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Sass/SCSS
+
+</summary>
 
 </details>
 
 <details>
-<summary> Less </summary>
+<summary>
 
-</details>
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Less
 
-### Extra
-
-<details>
-<summary> PixiJS </summary>
-
-</details>
-
-<details>
-<summary> Unity </summary>
-
-</details>
-
-<details>
-<summary> MonoGame </summary>
-
-</details>
-
-<details>
-<summary> Ren'Py </summary>
+</summary>
 
 </details>
