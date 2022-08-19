@@ -1,4 +1,6 @@
-**Symfony Guide**
+**Guides**
+
+**Symfony**
 1. [[Opzet Symfony-ontwikkeling|Symfony-Setup]]
 1. [[Project aanmaken|Symfony-project-creation]]
 1. [[Configuratie met .env|Symfony-config]]
