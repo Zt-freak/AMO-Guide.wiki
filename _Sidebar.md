@@ -50,7 +50,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Symfony
+#### <img src="https://symfony.com/logos/symfony_black_03.svg" alt="drawing" width="20"> Symfony
 
 </summary>
 
@@ -81,7 +81,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Laravel
+#### <img src="https://raw.githubusercontent.com/laravel/art/master/logo-mark/5%20svg/3%20rgb/1%20Full%20Color/laravel-mark-rgb-red.svg" alt="drawing" width="20"> Laravel
 
 </summary>
 
@@ -90,7 +90,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> ASP.NET
+#### <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg" alt="drawing" width="20"> ASP.NET
 
 </summary>
 
@@ -124,7 +124,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> React
+#### <img src="https://raw.githubusercontent.com/reactjs/reactjs.org/main/src/icons/logo.svg" alt="drawing" width="20"> React
 
 </summary>
 
@@ -133,7 +133,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Angular
+#### <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="drawing" width="20"> Angular
 
 </summary>
 
@@ -142,7 +142,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Vue
+#### <img src="https://raw.githubusercontent.com/vuejs/art/9f8ee218d32b52c2d150212f22798a7a61689361/logo.svg" alt="drawing" width="20"> Vue
 
 </summary>
 
@@ -151,7 +151,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> jQuery
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/JQuery-Logo.svg" alt="drawing" width="20"> jQuery
 
 </summary>
 
@@ -162,7 +162,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Git
+#### <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="drawing" width="20"> Git
 
 </summary>
 
