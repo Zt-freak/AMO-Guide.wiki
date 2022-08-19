@@ -1,4 +1,4 @@
-** Back-end **
+**Back-end**
 
 <details>
 <summary> Symfony </summary>
@@ -60,7 +60,29 @@
 
 </details>
 
-** Source control **
+**Front-end**
+
+<details>
+<summary> React </summary>
+
+</details>
+
+<details>
+<summary> Angular </summary>
+
+</details>
+
+<details>
+<summary> Vue </summary>
+
+</details>
+
+<details>
+<summary> jQuery </summary>
+
+</details>
+
+**Source control**
 
 <details>
 <summary> Git </summary>
@@ -74,5 +96,17 @@
 1. [[Pull requests|Git-pr]]
 1. [[Merge conflicts|Git-merge-conflict]]
 1. [[CI met GitHub Actions|Git-ci]]
+
+</details>
+
+**Design**
+
+<details>
+<summary> Sass/SCSS </summary>
+
+</details>
+
+<details>
+<summary> Less </summary>
 
 </details>
