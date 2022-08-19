@@ -2,7 +2,7 @@
 1. [[Opzet Symfony-ontwikkeling|Symfony-Setup]]
 1. [[Project aanmaken|Symfony-project-creation]]
 1. [[Configuratie met .env|Symfony-config]]
-1. [[Entity-klasse aanmaken|Symfony-Entity]]
+1. [[Entity-klasse aanmaken|Symfony-entity]]
 1. [[Relaties en mapping|Symfony-ORM]]
 1. [[Database aanmaken en updaten|Symfony-Db]]
 1. [[Repository-klasse|Symfony-repository]]
@@ -20,6 +20,17 @@
 1. [[e-mails sturen|Symfony-mailing]]
 1. [[Project deployen|Symfony-deployment]]
 1. [[Symfony containerisen met Docker|Symfony-docker]]
+
+**Laravel**
+
+**.NET**
+1. [[Opzet .NET|dotnet-setup]]
+1. [[Project aanmaken|dotnet-project-creation]]
+1. [[Configuratie met appsettings.json|dotnet-config]]
+1. [[Entity-klasse aanmaken|dotnet-entity]]
+1. [[Relaties en mapping|dotnet-ORM]]
+1. [[Entity Framework|dotnet-EF]]
+1. [[Database aanmaken en updaten|dotnet-Db]]
 
 **Git**
 1. [[Opzet Git|Git-setup]]
