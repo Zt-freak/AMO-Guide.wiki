@@ -1,4 +1,4 @@
-**Back-end**
+### Back-end
 
 <details>
 <summary> Symfony </summary>
@@ -60,7 +60,7 @@
 
 </details>
 
-**Front-end**
+### Front-end
 
 <details>
 <summary> React </summary>
@@ -82,7 +82,7 @@
 
 </details>
 
-**Source control**
+### Source control
 
 <details>
 <summary> Git </summary>
@@ -99,7 +99,7 @@
 
 </details>
 
-**Design**
+### Styling
 
 <details>
 <summary> Sass/SCSS </summary>
