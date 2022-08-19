@@ -183,7 +183,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Sass/SCSS
+#### <img src="https://sass-lang.com/assets/img/styleguide/color-1c4aab2b.png" alt="drawing" width="20"> Sass/SCSS
 
 </summary>
 
@@ -192,7 +192,7 @@
 <details>
 <summary>
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="drawing" width="20"> Less
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LESS_Logo.svg" alt="drawing" width="20"> Less
 
 </summary>
 
