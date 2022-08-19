@@ -1,6 +1,8 @@
-**Guides**
+** Back-end **
 
-**Symfony**
+<details>
+<summary> Symfony </summary>
+
 1. [[Opzet Symfony-ontwikkeling|Symfony-Setup]]
 1. [[Project aanmaken|Symfony-project-creation]]
 1. [[Configuratie met .env|Symfony-config]]
@@ -23,9 +25,16 @@
 1. [[Project deployen|Symfony-deployment]]
 1. [[Symfony containerisen met Docker|Symfony-docker]]
 
-**Laravel**
+</details>
 
-**.NET**
+<details>
+<summary> Laravel </summary>
+
+</details>
+
+<details>
+<summary> .NET </summary>
+
 1. [[Opzet .NET|dotnet-setup]]
 1. [[Project aanmaken|dotnet-project-creation]]
 1. [[Configuratie met appsettings.json|dotnet-config]]
@@ -49,7 +58,13 @@
 1. [[Project deployen|dotnet-deployment]]
 1. [[.NET containerisen met Docker|dotnet-docker]]
 
-**Git**
+</details>
+
+** Source control **
+
+<details>
+<summary> Git </summary>
+
 1. [[Opzet Git|Git-setup]]
 1. [[Opzet GitHub|Git-GitHub]]
 1. [[Git repository aanmaken|Git-init]]
@@ -59,3 +74,5 @@
 1. [[Pull requests|Git-pr]]
 1. [[Merge conflicts|Git-merge-conflict]]
 1. [[CI met GitHub Actions|Git-ci]]
+
+</details>
