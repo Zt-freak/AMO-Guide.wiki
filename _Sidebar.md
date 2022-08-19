@@ -33,7 +33,7 @@
 </details>
 
 <details>
-<summary> .NET </summary>
+<summary> ASP.NET </summary>
 
 1. [[Opzet .NET|dotnet-setup]]
 1. [[Project aanmaken|dotnet-project-creation]]
@@ -56,7 +56,7 @@
 1. [[JWT|dotnet-JWT]]
 1. [[e-mails sturen|dotnet-mailing]]
 1. [[Project deployen|dotnet-deployment]]
-1. [[.NET containerisen met Docker|dotnet-docker]]
+1. [[ASP.NET containerisen met Docker|dotnet-docker]]
 
 </details>
 
