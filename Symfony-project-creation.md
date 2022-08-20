@@ -8,7 +8,7 @@ Er zijn meerdere manieren om een nieuw Symfony-project aan te maken of *scaffold
 > ```
 > Of als je versie van Symfony CLI in jaren niet geüpdatet is:
 > ```shellsession
-> symfony new  AMOguide --full
+> symfony new AMOguide --full
 > ```
 
 > **Composer**
