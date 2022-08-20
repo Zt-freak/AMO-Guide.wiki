@@ -1,11 +1,6 @@
 ### Back-end
 
-<details>
-<summary>
-
 #### <img src="https://symfony.com/logos/symfony_black_03.svg" alt="drawing" width="20"> Symfony
-
-</summary>
 
 1. [[Opzet Symfony-ontwikkeling|Symfony-Setup]]
 1. [[Project aanmaken|Symfony-project-creation]]
@@ -29,23 +24,9 @@
 1. [[Project deployen|Symfony-deployment]]
 1. [[Symfony containerisen met Docker|Symfony-docker]]
 
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://raw.githubusercontent.com/laravel/art/master/logo-mark/5%20svg/3%20rgb/1%20Full%20Color/laravel-mark-rgb-red.svg" alt="drawing" width="20"> Laravel
 
-</summary>
-
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg" alt="drawing" width="20"> ASP.NET
-
-</summary>
 
 1. [[Opzet .NET|dotnet-setup]]
 1. [[Project aanmaken|dotnet-project-creation]]
@@ -70,54 +51,19 @@
 1. [[Project deployen|dotnet-deployment]]
 1. [[ASP.NET containerisen met Docker|dotnet-docker]]
 
-</details>
-
 ### Front-end
-
-<details>
-<summary>
 
 #### <img src="https://raw.githubusercontent.com/reactjs/reactjs.org/main/src/icons/logo.svg" alt="drawing" width="20"> React
 
-</summary>
-
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="drawing" width="20"> Angular
-
-</summary>
-
-</details>
-
-<details>
-<summary>
 
 #### <img src="https://raw.githubusercontent.com/vuejs/art/9f8ee218d32b52c2d150212f22798a7a61689361/logo.svg" alt="drawing" width="20"> Vue
 
-</summary>
-
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/JQuery-Logo.svg" alt="drawing" width="20"> jQuery
-
-</summary>
-
-</details>
 
 ### Source control
 
-<details>
-<summary>
-
 #### <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="drawing" width="20"> Git
-
-</summary>
 
 1. [[Opzet Git|Git-setup]]
 1. [[Opzet GitHub|Git-GitHub]]
@@ -129,71 +75,20 @@
 1. [[Merge conflicts|Git-merge-conflict]]
 1. [[CI met GitHub Actions|Git-ci]]
 
-</details>
-
 ### Styling
-
-<details>
-<summary>
 
 #### <img src="https://sass-lang.com/assets/img/styleguide/color-1c4aab2b.png" alt="drawing" width="20"> Sass/SCSS
 
-</summary>
-
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LESS_Logo.svg" alt="drawing" width="20"> Less
-
-</summary>
-
-</details>
 
 ### Basis
 
-<details>
-<summary>
-
 #### <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg" alt="drawing" width="20"> HTML
-
-</summary>
-
-</details>
-
-<details>
-<summary>
 
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="drawing" width="20"> CSS
 
-</summary>
-
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" alt="drawing" width="20"> JavaScript
-
-</summary>
-
-</details>
-
-<details>
-<summary>
 
 #### <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="drawing" width="20"> PHP
 
-</summary>
-
-</details>
-
-<details>
-<summary>
-
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" alt="drawing" width="20"> C#
-
-</summary>
-
-</details>
