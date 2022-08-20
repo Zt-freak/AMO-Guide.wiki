@@ -50,7 +50,7 @@ Symfony heeft een eigen *command-line interface* (CLI), met deze CLI kan je deve
 
 #### Installatie
 
-Afhankelijk van de besturingssysteem en CPU kan je een versie voor jouw setup downloaden. We gebruiken Windows voor deze guide, maar als je bijvoorbeeld Linus gebruikt helpen we je ook even op weg.
+Afhankelijk van de besturingssysteem en CPU kan je een versie voor jouw setup downloaden. We gebruiken Windows voor deze guide, maar als je bijvoorbeeld Linux gebruikt helpen we je ook even op weg.
 
 ##### Windows
 
@@ -72,6 +72,27 @@ Als je geen software manager hebt kan je vanaf GitHub binaries downloaden.
 * [386](https://github.com/symfony-cli/symfony-cli/releases/download/v5.4.13/symfony-cli_windows_386.zip)
 
 Je zul als je het op deze manier doet wel je Enviornment variables in Windows moeten aanpassen om Symfony CLI overal te kunnen gebruiken.
+
+##### Linux
+
+> **APT**
+> ```shellsession
+> curl -1sLf 'https://dl.cloudsmith.io/public/symfony/stable/setup.deb.sh' | sudo -E bash
+> sudo apt install symfony-cli
+> ```
+
+> **YUM**
+> ```shellsession
+> curl -1sLf 'https://dl.cloudsmith.io/public/symfony/stable/setup.rpm.sh' | sudo -E bash
+> sudo dnf install symfony-cli
+> ```
+
+> **APK**
+> ```shellsession
+> sudo apk add --no-cache bash
+> curl -1sLf 'https://dl.cloudsmith.io/public/symfony/stable/setup.alpine.sh' | sudo -E bash
+> sudo apk add symfony-cli
+> ```
 
 ### Database server
 
