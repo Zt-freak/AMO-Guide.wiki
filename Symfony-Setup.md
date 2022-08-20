@@ -48,6 +48,31 @@ Symfony heeft een eigen *command-line interface* (CLI), met deze CLI kan je deve
 
 * [Symfony CLI](https://symfony.com/download)
 
+#### Installatie
+
+Afhankelijk van de besturingssysteem en CPU kan je een versie voor jouw setup downloaden. We gebruiken Windows voor deze guide, maar als je bijvoorbeeld Linus gebruikt helpen we je ook even op weg.
+
+##### Windows
+
+Installeren kan heel makkelijk als je een software manager hebt.
+
+> **Scoop**
+> ```shellsession
+> scoop install symfony-cli
+> ```
+
+> **Chocolatey**
+> ```shellsession
+> choco install symfony-cli
+> ```
+
+Als je geen software manager hebt kan je vanaf GitHub binaries downloaden.
+
+* [amd64](https://github.com/symfony-cli/symfony-cli/releases/download/v5.4.13/symfony-cli_windows_amd64.zip)
+* [386](https://github.com/symfony-cli/symfony-cli/releases/download/v5.4.13/symfony-cli_windows_386.zip)
+
+Je zul als je het op deze manier doet wel je Enviornment valiables in Windows moeten aanpassen om Symfony CLI overal te kunnen gebruiken.
+
 ### Database server
 
 We hebben een Databaseserver nodig als we data willen opslaan in een SQL- of NoSQL-database. **XAMPP komt met MariaDB** gebundeld. MariaDB en MySQL zijn op dezelfde code gebouwd, MariaDB is een fork van MySQL. Verder heb je nog PostgreSQL, Transact-SQL (Microsoft SQL Server) en PL/SQL (Oracle). Voor deze guide gebruiken we XAMPP's MariaDB-installatie.
