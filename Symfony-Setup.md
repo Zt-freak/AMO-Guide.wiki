@@ -1,0 +1,43 @@
+Dit is een guide over het **opzetten van een ontwikkelomgeving voor Symfony**. Hier is een lijst met software die je nodig hebt:
+
+- Een IDE of editor
+- PHP
+- Composer
+- Symfony CLI
+
+Hiernaast is het ook handig om de volgende software te hebben:
+
+- Database server
+- PHP-server voor deployment
+- Git
+
+## IDE of editor
+
+Een *Integrated Development Environment* (IDE) of een andere editor is belangrijk voor het kunnen schrijven van code. Het is ook vaak handig als er een terminal of console in de editor geïntegreerd zit. Voor deze guide wordt **Visual Studio Code** gebruikt, maar gebruik zelf de editor waar jij een voorkeur voor hebt.
+
+Hier is een lijstje met editors en IDE's.
+
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [PhpStorm](https://www.jetbrains.com/phpstorm/)
+* [Atom](https://atom.io/)
+* [Sublime Text](https://www.sublimetext.com/)
+
+## PHP
+
+*PHP: Hypertext Preprocessor* (PHP) is een general-purpose programmeer- en scriptingtaal. Het is de taal waarmee het Symfony-framework gebouwd is, het is daarom ook noodzakelijk dat we PHP geïnstalleerd hebben, zodat we PHP scripts kunnen uitvoeren.
+
+Pakketten als XAMPP bundelen zelf al PHP samen met een PHP-server, dat maakt het opzetten vrij simpel.
+
+* [XAMPP](https://www.apachefriends.org/) met PHP samengebundeld
+* [PHP](https://www.php.net/downloads.php) los downloaden
+
+## Composer
+*Composer* is een dependency manager voor PHP. Dit is handig voor het installeren van frameworks en libraries.
+
+* [Composer](https://getcomposer.org/)
+
+## Symfony CLI
+
+Symfony heeft een eigen *command-line interface* (CLI), met deze CLI kan je development builds van Symfony op een lokale PHP-server runnen.
+
+* [Symfony CLI](https://symfony.com/download)
