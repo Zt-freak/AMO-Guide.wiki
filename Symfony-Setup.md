@@ -11,7 +11,7 @@ Hiernaast is het ook handig om de volgende software te hebben:
 - PHP-server voor deployment
 - Git
 
-## IDE of editor
+## IDE / editor
 
 Een *Integrated Development Environment* (IDE) of een andere editor is belangrijk voor het kunnen schrijven van code. Het is ook vaak handig als er een terminal of console in de editor geïntegreerd zit. Voor deze guide wordt **Visual Studio Code** gebruikt, maar gebruik zelf de editor waar jij een voorkeur voor hebt.
 
