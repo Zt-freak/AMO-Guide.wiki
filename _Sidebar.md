@@ -1,50 +1,3 @@
-### Basis
-
-<details>
-<summary>
-
-#### <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg" alt="drawing" width="20"> HTML
-
-</summary>
-
-</details>
-
-<details>
-<summary>
-
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="drawing" width="20"> CSS
-
-</summary>
-
-</details>
-
-<details>
-<summary>
-
-#### <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" alt="drawing" width="20"> JavaScript
-
-</summary>
-
-</details>
-
-<details>
-<summary>
-
-#### <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="drawing" width="20"> PHP
-
-</summary>
-
-</details>
-
-<details>
-<summary>
-
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" alt="drawing" width="20"> C#
-
-</summary>
-
-</details>
-
 ### Back-end
 
 <details>
@@ -193,6 +146,53 @@
 <summary>
 
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LESS_Logo.svg" alt="drawing" width="20"> Less
+
+</summary>
+
+</details>
+
+### Basis
+
+<details>
+<summary>
+
+#### <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg" alt="drawing" width="20"> HTML
+
+</summary>
+
+</details>
+
+<details>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="drawing" width="20"> CSS
+
+</summary>
+
+</details>
+
+<details>
+<summary>
+
+#### <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" alt="drawing" width="20"> JavaScript
+
+</summary>
+
+</details>
+
+<details>
+<summary>
+
+#### <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="drawing" width="20"> PHP
+
+</summary>
+
+</details>
+
+<details>
+<summary>
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" alt="drawing" width="20"> C#
 
 </summary>
 
