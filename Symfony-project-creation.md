@@ -1,0 +1,20 @@
+We gaan een nieuw Symfony-project opzetten genaamd "AMOguide". Open je terminal naar keuze en ga naar een folder waar je je projecten in zet. Sommige editors hebben zelf ook een integrated console. In Visual Studio Code kan je de toetsencombinatie `` Ctrl+ ` `` gebruiken om een terminal te openen.
+
+Er zijn meerdere manieren om een nieuw Symfony-project aan te maken of *scaffolden*.
+
+> **Symfony CLI**
+> ```shellsession
+> symfony new AMOguide --webapp
+> ```
+
+> **Composer**
+> ```shellsession
+> composer create-project symfony/website-skeleton AMOguide
+> ```
+
+Als je project gescaffold is, kan je de development server starten met dit command:
+
+> **Symfony CLI**
+> ```shellsession
+> symfony server:start
+> ```
