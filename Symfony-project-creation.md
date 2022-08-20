@@ -6,6 +6,10 @@ Er zijn meerdere manieren om een nieuw Symfony-project aan te maken of *scaffold
 > ```shellsession
 > symfony new --webapp AMOguide
 > ```
+> Of als je versie van Symfony CLI in jaren niet geüpdatet is:
+> ```shellsession
+> symfony new  AMOguide --full
+> ```
 
 > **Composer**
 > ```shellsession
