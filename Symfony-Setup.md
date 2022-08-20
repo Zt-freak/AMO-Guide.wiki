@@ -15,7 +15,7 @@ Hiernaast is het ook handig om de volgende software te hebben:
 
 Een *Integrated Development Environment* (IDE) of een andere editor is belangrijk voor het kunnen schrijven van code. Het is ook vaak handig als er een terminal of console in de editor geïntegreerd zit. Voor deze guide wordt **Visual Studio Code** gebruikt, maar gebruik zelf de editor waar jij een voorkeur voor hebt.
 
-Hier is een lijstje met editors en IDE's.
+Hier is een lijstje met editors en IDE's:
 
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [PhpStorm](https://www.jetbrains.com/phpstorm/)
@@ -41,3 +41,9 @@ Pakketten als XAMPP bundelen zelf al PHP samen met een PHP-server, dat maakt het
 Symfony heeft een eigen *command-line interface* (CLI), met deze CLI kan je development builds van Symfony op een lokale PHP-server runnen.
 
 * [Symfony CLI](https://symfony.com/download)
+
+## Database server
+We hebben een Databaseserver nodig als we data willen opslaan in een SQL- of NoSQL-database. **XAMPP komt met MariaDB** gebundeld. MariaDB en MySQL zijn op dezelfde code gebouwd, MariaDB is een fork van MySQL. Verder heb je nog PostgreSQL, Transact-SQL (Microsoft SQL Server) en PL/SQL (Oracle). Voor deze guide gebruiken we XAMPP's MariaDB-installatie.
+
+* [XAMPP](https://www.apachefriends.org/) komt met MariaDB samengebundeld
+* [SQL Server Express LocalDB](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb)
