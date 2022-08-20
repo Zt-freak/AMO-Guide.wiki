@@ -5,11 +5,12 @@ Dit is een guide over het **opzetten van een ontwikkelomgeving voor Symfony**. H
 - Composer
 - Symfony CLI
 
-Hiernaast is het ook handig om de volgende software te hebben:
+Hiernaast is het ook handig en/of interessant om de volgende software te hebben:
 
 - Database server
 - PHP-server voor deployment
 - Git
+- Docker
 
 ## IDE / editor
 
