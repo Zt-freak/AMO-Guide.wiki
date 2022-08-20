@@ -23,4 +23,6 @@ Als je project gescaffold is, kan je de development server starten met dit comma
 > symfony server:start
 > ```
 
-Dit start een development server op de `localhost`, meestal op poort `
+Dit start een development server op de `localhost`, meestal op poort `8000`. Het poortnummer kan anders zijn, bijvoorbeeld als deze poort al door een ander proces wordt gebruikt.
+
+Meestal runt de server hier: [http://localhost:8000/](http://localhost:8000/)
