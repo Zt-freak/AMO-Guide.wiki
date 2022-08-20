@@ -1,6 +1,6 @@
 ### Back-end
 
-#### <img src="https://symfony.com/logos/symfony_black_03.svg" alt="drawing" width="20"> Symfony
+#### <img src="https://symfony.com/logos/symfony_black_03.svg" width="18" height="18"> Symfony
 
 1. [[Opzet Symfony-ontwikkeling|Symfony-Setup]]
 1. [[Project aanmaken|Symfony-project-creation]]
@@ -24,9 +24,9 @@
 1. [[Project deployen|Symfony-deployment]]
 1. [[Symfony containerisen met Docker|Symfony-docker]]
 
-#### <img src="https://raw.githubusercontent.com/laravel/art/master/logo-mark/5%20svg/3%20rgb/1%20Full%20Color/laravel-mark-rgb-red.svg" alt="drawing" width="20"> Laravel
+#### <img src="https://raw.githubusercontent.com/laravel/art/master/logo-mark/5%20svg/3%20rgb/1%20Full%20Color/laravel-mark-rgb-red.svg" width="18" height="18"> Laravel
 
-#### <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg" alt="drawing" width="20"> ASP.NET
+#### <img src="https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg" width="18" height="18"> ASP.NET
 
 1. [[Opzet .NET|dotnet-setup]]
 1. [[Project aanmaken|dotnet-project-creation]]
@@ -53,17 +53,17 @@
 
 ### Front-end
 
-#### <img src="https://raw.githubusercontent.com/reactjs/reactjs.org/main/src/icons/logo.svg" alt="drawing" width="20"> React
+#### <img src="https://raw.githubusercontent.com/reactjs/reactjs.org/main/src/icons/logo.svg" width="18" height="18"> React
 
-#### <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="drawing" width="20"> Angular
+#### <img src="https://angular.io/assets/images/logos/angular/angular.svg" width="18" height="18"> Angular
 
-#### <img src="https://raw.githubusercontent.com/vuejs/art/9f8ee218d32b52c2d150212f22798a7a61689361/logo.svg" alt="drawing" width="20"> Vue
+#### <img src="https://raw.githubusercontent.com/vuejs/art/9f8ee218d32b52c2d150212f22798a7a61689361/logo.svg" width="18" height="18"> Vue
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/JQuery-Logo.svg" alt="drawing" width="20"> jQuery
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/JQuery-Logo.svg" width="18" height="18"> jQuery
 
 ### Source control
 
-#### <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="drawing" width="20"> Git
+#### <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" width="18" height="18"> Git
 
 1. [[Opzet Git|Git-setup]]
 1. [[Opzet GitHub|Git-GitHub]]
@@ -77,18 +77,18 @@
 
 ### Styling
 
-#### <img src="https://sass-lang.com/assets/img/styleguide/color-1c4aab2b.png" alt="drawing" width="20"> Sass/SCSS
+#### <img src="https://sass-lang.com/assets/img/styleguide/color-1c4aab2b.png" width="18" height="18"> Sass/SCSS
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LESS_Logo.svg" alt="drawing" width="20"> Less
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LESS_Logo.svg" width="18" height="18"> Less
 
 ### Basis
 
-#### <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg" alt="drawing" width="20"> HTML
+#### <img src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg" width="18" height="18"> HTML
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" alt="drawing" width="20"> CSS
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/6/62/CSS3_logo.svg" width="18" height="18"> CSS
 
-#### <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" alt="drawing" width="20"> JavaScript
+#### <img src="https://raw.githubusercontent.com/voodootikigod/logo.js/master/js.svg" width="18" height="18"> JavaScript
 
-#### <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="drawing" width="20"> PHP
+#### <img src="https://www.php.net/images/logos/new-php-logo.svg" width="18" height="18"> PHP
 
-#### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" alt="drawing" width="20"> C#
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" width="18" height="18"> C#
