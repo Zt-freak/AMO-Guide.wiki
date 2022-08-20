@@ -4,7 +4,7 @@ Er zijn meerdere manieren om een nieuw Symfony-project aan te maken of *scaffold
 
 > **Symfony CLI**
 > ```shellsession
-> symfony new AMOguide --webapp
+> symfony new --webapp AMOguide
 > ```
 
 > **Composer**
@@ -18,3 +18,5 @@ Als je project gescaffold is, kan je de development server starten met dit comma
 > ```shellsession
 > symfony server:start
 > ```
+
+Dit start een development server op de `localhost`, meestal op poort `
