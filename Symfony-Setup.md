@@ -43,7 +43,16 @@ Symfony heeft een eigen *command-line interface* (CLI), met deze CLI kan je deve
 * [Symfony CLI](https://symfony.com/download)
 
 ## Database server
+
 We hebben een Databaseserver nodig als we data willen opslaan in een SQL- of NoSQL-database. **XAMPP komt met MariaDB** gebundeld. MariaDB en MySQL zijn op dezelfde code gebouwd, MariaDB is een fork van MySQL. Verder heb je nog PostgreSQL, Transact-SQL (Microsoft SQL Server) en PL/SQL (Oracle). Voor deze guide gebruiken we XAMPP's MariaDB-installatie.
 
 * [XAMPP](https://www.apachefriends.org/) komt met MariaDB samengebundeld
 * [SQL Server Express LocalDB](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/sql-server-express-localdb)
+
+## Git
+
+Git is een *source-control manager* (scm), dit is handig als meerdere mensen aan dezelfde codebase werken en je niet wilt dat hun wijzigingen elkaar in de weg gaan zitten, het is ook als je alleen aan een project werkt handig, om de wijzigingen op een nondestructieve wijze op te slaan.
+
+* [Git](https://git-scm.com/)
+
+Er zijn ook clouddiensten om je Git repositories online te zetten. GitHub, GitLab, BitBucket en Azure DevOps zijn hier enkele van. Je kan ook je eigen Git server maken.
