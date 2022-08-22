@@ -8,3 +8,12 @@ Check eerst of je lokale MySQL-server runt, daarna gaan we het volgende command 
 > ```shellsession
 > php bin/console doctrine:database:create
 > ```
+
+Wanneer de database aangemaakt is, kunnen we de tabellen toevoegen:
+
+> **Terminal**
+> ```shellsession
+> php bin/console doctrine:schema:update --force
+> ```
+
+Controleer in een databaseviewer of de tabellen correct aangemaakt zijn. Bijvoorbeeld MySQL Workbench of PHPMyAdmin.
