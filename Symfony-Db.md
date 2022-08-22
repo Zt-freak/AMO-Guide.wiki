@@ -13,7 +13,13 @@ Wanneer de database aangemaakt is, kunnen we de tabellen toevoegen:
 
 > **Terminal**
 > ```shellsession
+> php bin/console doctrine:schema:update
+> ```
+> Soms wilt doctrine lastig doen bij het updaten van een database. We kunnen meestal Doctrine wel forceren om de updates uit te voeren met
+> ```shellsession
 > php bin/console doctrine:schema:update --force
 > ```
 
 Controleer in een databaseviewer of de tabellen correct aangemaakt zijn. Bijvoorbeeld MySQL Workbench of PHPMyAdmin.
+
+## Migrations
