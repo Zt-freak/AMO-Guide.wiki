@@ -193,4 +193,8 @@ class Category
 
 Je kan met Symfony en de meeste andere ORM zowel een database genereren uit classes als andersom.
 
-* [[DB-first in Symfony|Symfony-Db-first]]
+**Entity-first** is wat we zojuist hebben gedaan. We maken eerst de entiteitklassen en daaruit gaan we tabellen in een database genereren.
+
+**Database-first** is wanneer we eerst databasetabelen maken om daarna vervolgens klassen uit te genereren. Dit kan handig zijn als jouw Symfony-applicatie een al bestaande database benaderd die misschien ook door andere applicaties wordt aangesproken.
+
+* Zie ook: [[DB-first in Symfony|Symfony-Db-first]]
