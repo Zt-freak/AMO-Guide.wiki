@@ -1,4 +1,5 @@
 # Je ontwikkelomgeving voor Symfony-ontwikkeling
+<sub>*Door: [[Apodemus|author-Zt-freak]]*</sub>
 
 Dit is een guide over het **opzetten van een ontwikkelomgeving voor Symfony**.
 
