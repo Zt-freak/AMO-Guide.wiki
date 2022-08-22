@@ -1,3 +1,4 @@
+# Entiteitsklasen
 <sub>*Door: [[Apodemus|author-Zt-freak]]*</sub>
 
 In je `src/Entity` folder kan je je entiteiten toevoegen. Dit zijn dataklassen die eigenlijk modellen zijn voor het gebruik door andere classes, ze doen meestal zelf niets.
