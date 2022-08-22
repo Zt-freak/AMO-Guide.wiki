@@ -61,7 +61,7 @@ In het deel `DATABASE_URL` kan je je connection string voor je database plaatsen
 
 > ***LET OP!*** Als je project publiek is op bijvoorbeeld GitHub, plaats dan **NOOIT** je connection string van een database die niet je localhost is in de .env! Je connection string bevat je inloggegevens. Het is beter om in production de environment settings van je web server te gebruiken.
 
-Hier is een voorbeeld van een MySQL connection string: `"mysql://username:password@127.0.0.1:3306/app?serverVersion=8&charset=utf8mb4"`
+Hier is een voorbeeld van een MySQL connection string: `"mysql://username:password@127.0.0.1:3306/DatabaseSchemaNaam?serverVersion=8&charset=utf8mb4"`
 
 > Handig om te weten: Het domein `localhost` komt by default over met het IP-adres `127.0.0.1`. Deze twee dingen betekenen meestal hetzelfde.
 
