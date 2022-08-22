@@ -32,4 +32,4 @@ Meestal runt de server hier: [http://localhost:8000/](http://localhost:8000/)
 
 ## Verder
 
-* [[Configuratie|Symfony-config]]
+* [[.env configuratie|Symfony-config]]
