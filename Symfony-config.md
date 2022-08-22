@@ -63,7 +63,7 @@ In het deel `DATABASE_URL` kan je je connection string voor je database plaatsen
 
 Hier is een voorbeeld van een MySQL connection string: `"mysql://username:password@127.0.0.1:3306/DatabaseSchemaNaam?serverVersion=8&charset=utf8mb4"`
 
-> Handig om te weten: Het domein `localhost` komt by default over met het IP-adres `127.0.0.1`. Deze twee dingen betekenen meestal hetzelfde.
+> Handig om te weten: Het domein `localhost` komt by default over met het IP-adres `127.0.0.1`. Deze twee dingen betekenen onder normale omstandigheden hetzelfde, namelijk: je lokale computer.
 
 Let op dat je het juiste poortnummer gebruikt. Normaal gesproken is dit `3306` voor MySQL.
 
