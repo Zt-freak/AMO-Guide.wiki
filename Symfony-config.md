@@ -1,4 +1,4 @@
-#Configuratie
+# Configuratie
 <sub>*Door: [[Apodemus|author-Zt-freak]]*</sub>
 
 We gaan de databaseconnectie configureren, dit wordt in het `.env` bestand gedaan. Verder worden configuratiebestanden gebruikt voor het bewaren voor keys en om de environment in te stellen.
