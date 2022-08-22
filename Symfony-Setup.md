@@ -71,7 +71,7 @@ Als je geen software manager hebt kan je vanaf GitHub binaries downloaden.
 * [amd64](https://github.com/symfony-cli/symfony-cli/releases/download/v5.4.13/symfony-cli_windows_amd64.zip)
 * [386](https://github.com/symfony-cli/symfony-cli/releases/download/v5.4.13/symfony-cli_windows_386.zip)
 
-Je zul als je het op deze manier doet wel je Enviornment variables in Windows moeten aanpassen om Symfony CLI overal te kunnen gebruiken.
+Je zul als je het op deze manier doet wel je Environment variables in Windows moeten aanpassen om Symfony CLI overal te kunnen gebruiken.
 
 ##### Linux
 
