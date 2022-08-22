@@ -55,14 +55,6 @@ DATABASE_URL="postgresql://app:!ChangeMe!@127.0.0.1:5432/app?serverVersion=14&ch
 
 </details>
 
-## App Environment
-
-Symfony heeft standaard die soorten app enviornments: `prod`, `dev` en `test`. Elke van deze modi kan gebruik maken van zijn eigen configuratie.
-
-Dit kan worden ingesteld in het deel `APP_ENV`.
-
-Op dit moment hoef je dit nog niet aan te passen, maar het is goed om te weten dat dit er is.
-
 ## Databaseconfiguratie
 
 In het deel `DATABASE_URL` kan je je connection string voor je database plaatsen.
@@ -76,3 +68,11 @@ Hier is een voorbeeld van een MySQL connection string: `"mysql://username:passwo
 Let op dat je het juiste poortnummer gebruikt. Normaal gesproken is dit `3306` voor MySQL.
 
 Als je een andere soort connection string nodig hebt kan [deze site](https://www.connectionstrings.com/) handig zijn.
+
+## App Environment
+
+Symfony heeft standaard die soorten app enviornments: `prod`, `dev` en `test`. Elke van deze modi kan gebruik maken van zijn eigen configuratie.
+
+Dit kan worden ingesteld in het deel `APP_ENV`.
+
+Op dit moment hoef je dit nog niet aan te passen, maar het is goed om te weten dat dit er is.
