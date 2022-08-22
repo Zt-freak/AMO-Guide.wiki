@@ -3,6 +3,10 @@ We gaan de databaseconnectie configureren, dit wordt in het `.env` bestand gedaa
 
 Symfony heeft standaard die soorten app enviornments: `prod`, `dev` en `test`. Elke van deze modi kan gebruik maken van zijn eigen configuratie.
 
+Dit kan worden ingesteld in het deel `APP_ENV`.
+
+Op dit moment hoef je dit nog niet aan te passen, maar het is goed om te weten dat dit er is.
+
 ## Databaseconfiguratie
 
 In het deel `DATABASE_URL` kan je je connection string voor je database plaatsen.
