@@ -6,8 +6,8 @@ In je `src/Entity` folder kan je je entiteiten toevoegen. Dit zijn dataklassen d
 ## Entity class
 In de console voeren we dit uit:
 
-**Terminal**
-> ```PowerShell
+> **Terminal**
+> ```shellsession
 > php bin/console make:entity Product
 > ```
 
