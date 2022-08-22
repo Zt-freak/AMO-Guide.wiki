@@ -72,6 +72,7 @@
 1. [[Workflow|Git-flow]]
 1. [[Pull requests|Git-pr]]
 1. [[Merge conflicts|Git-merge-conflict]]
+1. [[Kies het juiste Git platform voor jou|Git-platforms]]
 1. [[CI met GitHub Actions|Git-ci]]
 
 ### Styling
