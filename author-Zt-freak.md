@@ -1,1 +1,1 @@
-**Apodemus** of **Zt-freak** is een alumnus Applicatie- en Mediaontwikkelaar van mboRijnland in 2020. ze is gespecialiseerd in grafische vormgeving en Symfony en .NET.
+**Apodemus** of **Zt-freak** is een alumnus Applicatie- en Mediaontwikkelaar van mboRijnland in 2020. Ze is gespecialiseerd in grafische vormgeving en Symfony en .NET.
