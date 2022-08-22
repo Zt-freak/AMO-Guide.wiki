@@ -1,3 +1,6 @@
+# Een Symfony-project opzetten
+<sub>*Door: [[Apodemus|author-Zt-freak]]*</sub>
+
 We gaan een nieuw Symfony-project opzetten genaamd "AMOguide". Open je terminal naar keuze en ga naar een folder waar je je projecten in zet. Sommige editors hebben zelf ook een integrated console. In Visual Studio Code kan je de toetsencombinatie `` Ctrl+ ` `` gebruiken om een terminal te openen.
 
 Er zijn meerdere manieren om een nieuw Symfony-project aan te maken of *scaffolden*.
@@ -29,3 +32,4 @@ Meestal runt de server hier: [http://localhost:8000/](http://localhost:8000/)
 
 ## Verder
 
+* [[Configuratie|Symfony-config]]
