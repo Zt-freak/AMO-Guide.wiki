@@ -6,7 +6,6 @@
 1. [[Project aanmaken|Symfony-project-creation]]
 1. [[Configuratie met .env|Symfony-config]]
 1. [[Entity-klasse aanmaken|Symfony-entity]]
-1. [[Relaties en mapping|Symfony-ORM]]
 1. [[Database aanmaken en updaten|Symfony-Db]]
 1. [[Repository-klasse|Symfony-repository]]
 1. [[Controller|Symfony-controller]]
