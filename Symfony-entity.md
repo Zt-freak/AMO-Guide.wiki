@@ -188,3 +188,9 @@ class Category
 }
   ```
 </details>
+
+## Entity-first vs. Database-first
+
+Je kan met Symfony en de meeste andere ORM zowel een database genereren uit classes als andersom.
+
+* [[DB-first in Symfony|Symfony-Db-first]]
