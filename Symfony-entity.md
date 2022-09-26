@@ -39,7 +39,7 @@ Dit is hoe in Symfony de ORM wordt aangegeven. We zien de `[ORM\Id]`, dit geeft 
 
 We gaan zo zien hoe een foreign key in de ORM eruit ziet. Maak een tweede class aan genaamd "Category", op dezelfde manier als de class Prodeuct.
 
-Het Product geven we het volgende veld:
+Category geven we het volgende veld:
 
 - string Name
 
