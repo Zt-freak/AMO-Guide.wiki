@@ -83,7 +83,14 @@
 1. [[Pull requests|Git-pr]]
 1. [[Merge conflicts|Git-merge-conflict]]
 1. [[Kies het juiste Git platform voor jou|Git-platforms]]
-1. [[CI met GitHub Actions|Git-ci]]
+
+#### GitHub
+
+1. TBA
+
+#### Azure DevOps
+
+1. TBA
 
 ### Styling
 
@@ -92,6 +99,24 @@
 1. TBA
 
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LESS_Logo.svg" width="18" height="18"> Less
+
+1. TBA
+
+### CI/CD
+
+#### GitHub Actions
+
+1. [[CI met GitHub Actions|Git-ci]]
+
+#### Azure Pipelines
+
+1. TBA
+
+#### Travis CI
+
+1. TBA
+
+#### Codacy
 
 1. TBA
 
@@ -114,5 +139,25 @@
 1. TBA
 
 #### <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/C_Sharp_wordmark.svg" width="18" height="18"> C#
+
+1. TBA
+
+#### MySQL
+
+1. TBA
+
+#### T-SQL
+
+1. TBA
+
+#### PL/SQL
+
+1. TBA
+
+#### PostgreSQL
+
+1. TBA
+
+#### MongoDB
 
 1. TBA
