@@ -51,7 +51,7 @@ Symfony heeft een eigen *command-line interface* (CLI), met deze CLI kan je deve
 
 #### Installatie
 
-Afhankelijk van de besturingssysteem en CPU kan je een versie voor jouw setup downloaden. We gebruiken Windows voor deze guide, maar als je bijvoorbeeld Linux gebruikt helpen we je ook even op weg.
+Afhankelijk van de besturingssysteem en CPU kan je een versie voor jouw setup downloaden.
 
 ##### Windows
 
