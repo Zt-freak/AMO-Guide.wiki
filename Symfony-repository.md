@@ -28,3 +28,7 @@ class ProductRepository extends ServiceEntityRepository
 ```
 
 Waar staat `Product|null` of `Product[]` is het returntype van de methode. `find()` en `findOneBy()` hebben een `Product` als returntype of `null`. `findAll()` en `findBy()` hebben een array van Producten als returntype (deze kan leeg zijn als er geen resultaten zijn).
+
+### Custom queries
+
+Je kan ook je eigen queries in methodes zetten. In een gescaffolde repository zitten al wat voorbeelden in comments.
