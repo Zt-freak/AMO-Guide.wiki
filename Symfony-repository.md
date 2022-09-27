@@ -11,7 +11,7 @@ Als we kijken naar deze repositories, zien we dat deze overerven van `ServiceEnt
 
 ## Methodes
 
-Van de generieke `ServiceEntityRepository` waar je repository van overerft krijg je al een aantal methodes. Een omschrijving staat ok al waarschijnlijk in comments boven de class.
+Van de generieke `ServiceEntityRepository` waar je repository van overerft krijg je al een aantal methodes. Een omschrijving van deze methodes staat ook al waarschijnlijk in comments boven de class.
 
 ```php
 /**
